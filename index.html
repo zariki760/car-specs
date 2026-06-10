@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Характеристики автомобилей — Mercedes, BMW, Audi, Porsche, VW</title>
+  <!-- Bootstrap CSS (стили из интернета) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Наши стили -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="bg-dark text-white text-center py-4">
+    <h1>Характеристики автомобилей</h1>
+    <p class="lead">Mercedes-Benz · BMW · Audi · Porsche · Volkswagen</p>
+  </header>
+
+  <main class="container my-4">
+    <!-- Панель фильтров -->
+    <div class="row g-3 align-items-end mb-4">
+      <div class="col-md-4">
+        <label for="brandSelect" class="form-label">Марка</label>
+        <select id="brandSelect" class="form-select">
+          <option value="">Все марки</option>
+          <option value="Mercedes-Benz">Mercedes-Benz</option>
+          <option value="BMW">BMW</option>
+          <option value="Audi">Audi</option>
+          <option value="Porsche">Porsche</option>
+          <option value="Volkswagen">Volkswagen</option>
+        </select>
+      </div>
+      <div class="col-md-4">
+        <label for="modelSelect" class="form-label">Модель</label>
+        <select id="modelSelect" class="form-select" disabled>
+          <option value="">Сначала выберите марку</option>
+        </select>
+      </div>
+      <div class="col-md-4">
+        <button id="showBtn" class="btn btn-primary w-100">Показать характеристики</button>
+      </div>
+    </div>
+
+    <!-- Сюда JS будет вставлять карточки авто -->
+    <div id="specsContainer"></div>
+  </main>
+
+  <footer class="bg-light text-center py-3 mt-5">
+    <small>Данные собраны из открытых источников. Сайт создан в учебных целях.</small>
+  </footer>
+
+  <!-- Bootstrap JS (необязателен, но пусть будет) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Наш скрипт -->
+  <script src="js/script.js"></script>
+</body>
+</html>

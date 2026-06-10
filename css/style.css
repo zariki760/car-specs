@@ -1,0 +1,17 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.car-card {
+  margin-bottom: 1.5rem;
+}
+
+.car-card img {
+  max-height: 200px;
+  object-fit: cover;
+}
+
+.spec-table th {
+  width: 40%;
+  background-color: #e9ecef;
+}

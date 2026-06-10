@@ -1,0 +1,52 @@
+[
+  {
+    "brand": "BMW",
+    "model": "M3 Competition",
+    "year": 2024,
+    "generation": "G80",
+    "engine": "3.0L Twin-Turbo I6",
+    "power_hp": 510,
+    "torque_nm": 650,
+    "acceleration_0_100": 3.9,
+    "top_speed_kmh": 250,
+    "fuel_type": "Petrol",
+    "transmission": "8-speed automatic",
+    "drive": "AWD",
+    "length_mm": 4794,
+    "width_mm": 1903,
+    "height_mm": 1433,
+    "wheelbase_mm": 2857,
+    "curb_weight_kg": 1780,
+    "fuel_consumption_l_100km": 10.2,
+    "seats": 5,
+    "doors": 4,
+    "price_eur": 100000,
+    "image_url": "https://example.com/bmw_m3.jpg"
+  },
+  {
+    "brand": "Mercedes-Benz",
+    "model": "C 63 S E Performance",
+    "year": 2024,
+    "generation": "W206",
+    "engine": "2.0L Turbo Hybrid I4",
+    "power_hp": 680,
+    "torque_nm": 1020,
+    "acceleration_0_100": 3.4,
+    "top_speed_kmh": 280,
+    "fuel_type": "Petrol/Electric",
+    "transmission": "9-speed automatic",
+    "drive": "AWD",
+    "length_mm": 4751,
+    "width_mm": 1890,
+    "height_mm": 1428,
+    "wheelbase_mm": 2865,
+    "curb_weight_kg": 2111,
+    "fuel_consumption_l_100km": 6.9,
+    "seats": 5,
+    "doors": 4,
+    "price_eur": 114888,
+    "image_url": "https://example.com/mercedes_c63.jpg"
+  }
+]
+
+  
